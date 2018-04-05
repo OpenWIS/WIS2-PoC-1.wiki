@@ -1,1 +1,1 @@
-Welcome to the djibouti wiki!
+Welcome to the WIS2-PoC-1 wiki!
