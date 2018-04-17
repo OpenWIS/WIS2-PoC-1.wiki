@@ -1,6 +1,4 @@
-# WIS2-PoC-1 User Guide
-
-## Introduction
+# Introduction
 
 The WIS2-PoC-1 system was designed in order to provide a flexible and modular architecture that will allow:
 - Discovery of weather data from commercial search engines
@@ -11,7 +9,7 @@ The WIS2-PoC-1 system was designed in order to provide a flexible and modular ar
 
 This document walks the reader through the functionality provided by the user interfaces of the system's components, and provides some basic information concerning the overall functionality.
 
-## System Components
+# System Components
 
 In its current form, the system is composed of the following sub-systems:
 
@@ -23,7 +21,7 @@ RDSH           | [https://openwis2.eurodyn.com/rdsh](https://openwis2.eurodyn.co
 AWISC          | [https://openwis2.eurodyn.com/awisc](https://openwis2.eurodyn.com/awisc)                   | The Authoritative WIS Catalogue application
 
 
-### 1. Local Data Sharing Hub (LDSH)
+## 1. Local Data Sharing Hub (LDSH)
 
 The `LDSH` is a semi-autonomous unit that allows qualified personnel to create datasets, and configure the dissemination of their update notifications and/or data.
 
@@ -35,13 +33,13 @@ The `LDSH` is a semi-autonomous unit that allows qualified personnel to create d
 > 
 > In order to allow its datasets to be searched in near-real time, it needs to be registered with an `Authoritative WIS Catalogue (AWISC)`.
 
-#### Home Page
+### Home Page
 
 The `Home Page` displays a table with the available datasets, and links to their public pages:
 
 <img src="img/ldsh-home.png" width="800" />
 
-#### Public Dataset Page
+### Public Dataset Page
 
 Each `Public Dataset Page` is created automatically when a new dataset is created in the LDSH, and displays relevant information such as:
 - Location
@@ -57,13 +55,13 @@ Each `Public Dataset Page` is created automatically when a new dataset is create
 
 <img src="img/ldsh-dataset-public.png" width="800" />
 
-#### Login Page
+### Login Page
 
 Clicking the button on the top-right of the header bar will open the `Login Page`, and allow users to provide their credentials and access the members' area:
 
 <img src="img/ldsh-login.png" width="800" />
 
-#### Datasets Page
+### Datasets Page
 
 The `Datasets Page` in the members' area displays the registered datasets of the LDSH, and allows users to:
 - Add a new dataset
@@ -73,23 +71,23 @@ The `Datasets Page` in the members' area displays the registered datasets of the
 
 <img src="img/ldsh-datasets.png" width="800" />
 
-#### Dataset Create/Edit Page
+### Dataset Create/Edit Page
 
 The `Datasets Create/Edit Page` allows the user to provide all necessary dataset information, using the follwing tabs.
 
-##### Tab: Dataset Information
+#### Tab: Dataset Information
 
 General dataset information, period, license, dataset image, measurements, update frequency.
 
 <img src="img/ldsh-dataset-edit-1.png" width="800" />
 
-##### Tab: Location Information
+#### Tab: Location Information
 
 Location and geo-location.
 
 <img src="img/ldsh-dataset-edit-2.png" width="800" />
 
-##### Tab: Dissemination Information
+#### Tab: Dissemination Information
 
 The `Relative URL` is a path intended to assist with better categorization of datasets within the LDSH. The `Filename Prefix` is the prefix of the files containing weather data, which will be uploaded (by FTP) to the LDSH, and later disseminated to subscribers.
 
@@ -99,13 +97,13 @@ If `RDSH Dissemination` is not checked, the data will only be available as an ad
 
 <img src="img/ldsh-dataset-edit-3.png" width="800" />
 
-##### Tab: Search Engine Metadata
+#### Tab: Search Engine Metadata
 
 Here the user can provide structured data (in JSON-LD format) in order to assist search engines to better index his LDSH pages.
 
 <img src="img/ldsh-dataset-edit-4.png" width="800" />
 
-#### RDSH Page
+### RDSH Page
 
 This page allows registration of the LDSH with a `Regional Data Sharing Hub (RDSH)`.
 
@@ -125,7 +123,7 @@ Once the LDSH is registered with the RDSH, subscription channels for disseminati
 
 <img src="img/ldsh-rdsh.png" width="800" />
 
-#### AWISC Page
+### AWISC Page
 
 This page allows registration of the LDSH with the `Authoritative WIS Catalogue (AWISC)`.
 
@@ -145,7 +143,7 @@ Once the LDSH is registered with the AWISC, it will be regularly indexed, and fu
 
 <img src="img/ldsh-awisc.png" width="800" />
 
-#### Settings Page
+### Settings Page
 
 This page allows the LDSH operator to define specific system settings.
 
@@ -160,7 +158,7 @@ Home page welcome text | The text which will be displayed at the welcome page
 
 <img src="img/ldsh-settings.png" width="800" />
 
-### 2. Remote Data Sharing Hub (RDSH)
+## 2. Remote Data Sharing Hub (RDSH)
 
 The `RDSH` is an autonomous unit that provides automated dissemination of weather dataset update notifications, and/or data.
 
@@ -169,19 +167,19 @@ The `RDSH` is an autonomous unit that provides automated dissemination of weathe
 > The RDSH does not have own data to disseminate. It only acts as proxy for disseminating information provided by registered `Local Data Sharing Hubs (LDSHs)`.
 
 
-#### Home Page
+### Home Page
 
 The `Home Page` displays a table with the registered LDSHs:
 
 <img src="img/rdsh-home.png" width="800" />
 
-#### Login Page
+### Login Page
 
 Clicking the button on the top-right of the header bar will open the `Login Page`, and allow users to provide their credentials and access the members' area:
 
 <img src="img/rdsh-login.png" width="800" />
 
-#### LDSHs Page
+### LDSHs Page
 
 The `LDSHs Page` in the members' area displays the registered Local Data Sharing Hubs, and allows users to:
 - Register a new LDSH
@@ -190,7 +188,7 @@ The `LDSHs Page` in the members' area displays the registered Local Data Sharing
 
 <img src="img/rdsh-ldshs.png" width="800" />
 
-#### LDSH Create/Edit Page
+### LDSH Create/Edit Page
 
 The `LDSH Create/Edit Page` allows the user to provide the following LDSH information:
 
@@ -203,7 +201,7 @@ Security Token   | May be auto-generated by clicking on the button next to the f
 
 <img src="img/rdsh-ldsh-edit.png" width="800" />
 
-#### Channels Page
+### Channels Page
 
 The `Channels Page` displays the existing LDSH dissemination channels for the RDSH. From here, the RDSH operator can:
 - View the channel information
@@ -217,7 +215,7 @@ The `Channels Page` displays the existing LDSH dissemination channels for the RD
 
 <img src="img/rdsh-channels.png" width="800" />
 
-#### View Channel Page
+### View Channel Page
 
 The `View Channel Page` displays information and graphs regarding the specific channel:
 - Name of the LDSH
@@ -228,7 +226,7 @@ The `View Channel Page` displays information and graphs regarding the specific c
 
 <img src="img/rdsh-channel-view.png" width="800" />
 
-#### Channel Monitoring Page
+### Channel Monitoring Page
 
 The `Channel Monitoring Page` displays information and graphs for all existing channels. From here, the operator can:
 - Open the specific channel information page
@@ -236,11 +234,11 @@ The `Channel Monitoring Page` displays information and graphs for all existing c
 
 <img src="img/rdsh-channels-monitor.png" width="800" />
 
-#### Settings Page
+### Settings Page
 
 This page allows the RDSH operator to define specific system settings.
 
-##### Tab: Identification
+#### Tab: Identification
 
 The `Identification` tab contains general settings for the RDSH.
 
@@ -253,7 +251,7 @@ Copyright              | Copyright information, if any
 
 <img src="img/rdsh-settings-1.png" width="800" />
 
-##### Tab: Message Broker
+#### Tab: Message Broker
 
 The `Message Broker` tab contains settings regarding the MQTT dissemination server.
 
@@ -265,7 +263,7 @@ MQTT Password          | Password that will be used to connect to the MQTT serve
 
 <img src="img/rdsh-settings-2.png" width="800" />
 
-##### Tab: Authentication
+#### Tab: Authentication
 
 The `Authentication` tab contains settings related to the RDSH web services' authencation.
 
@@ -275,7 +273,7 @@ JWT Secret             | `Secret` used to encode JWT tokens
 
 <img src="img/rdsh-settings-3.png" width="800" />
 
-### 2. Authoritative WIS Catalogue (AWISC)
+## 3. Authoritative WIS Catalogue (AWISC)
 
 The `AWISC` is an autonomous unit that provides weather dataset indexing/search services.
 
@@ -284,13 +282,13 @@ The `AWISC` is an autonomous unit that provides weather dataset indexing/search 
 > The AWISC does not have own data to search. Its function is to regularly index datasets provided by registered `Local Data Sharing Hubs (LDSHs)` and to allow users to search that information.
 
 
-#### Home Page
+### Home Page
 
 This is the AWISC `Home Page`:
 
 <img src="img/awisc-home.png" width="800" />
 
-#### Simple Search
+### Simple Search
 
 When performing a `Simple Search`, AWISC will try to match the search terms througout all the data provided for each dataset, in fields such as:
 - Dataset name and description
@@ -307,7 +305,7 @@ The search results provide the following information:
 - Dataset description, location information, file format, and last update date
 - LDSH information
 
-#### Advanced Search
+### Advanced Search
 
 When performing an `Advanced Search`, AWISC attempts to **exactly match** the selected WMO Code(s) to the ones declared in the dataset, and allows use of extra search terms to potentially refine the search with other dataset/LDSH information:
 
@@ -318,13 +316,13 @@ As with the Simple Search, the results provide the following information:
 - Dataset description, location information, file format, and last update date
 - LDSH information
 
-#### Login Page
+### Login Page
 
 Clicking the button on the top-right of the header bar will open the `Login Page`, and allow users to provide their credentials and access the members' area:
 
 <img src="img/awisc-login.png" width="800" />
 
-#### LDSHs Page
+### LDSHs Page
 
 The `LDSHs Page` in the members' area displays the registered Local Data Sharing Hubs, and allows users to:
 - Register a new LDSH
@@ -333,7 +331,7 @@ The `LDSHs Page` in the members' area displays the registered Local Data Sharing
 
 <img src="img/awisc-ldshs.png" width="800" />
 
-#### LDSH Create/Edit Page
+### LDSH Create/Edit Page
 
 The `LDSH Create/Edit Page` allows the user to provide the following LDSH information:
 
@@ -347,11 +345,11 @@ Security Token            | May be auto-generated by clicking on the button next
 
 <img src="img/awisc-ldsh-edit.png" width="800" />
 
-#### Settings Page
+### Settings Page
 
 This page allows the AWISC operator to define specific system settings.
 
-##### Tab: Identification
+#### Tab: Identification
 
 The `Identification` tab contains general settings for the AWISC.
 
@@ -364,7 +362,7 @@ Copyright              | Copyright information, if any
 
 <img src="img/awisc-settings-1.png" width="800" />
 
-##### Tab: Authentication
+#### Tab: Authentication
 
 The `Authentication` tab contains settings related to the RDSH web services' authencation.
 
