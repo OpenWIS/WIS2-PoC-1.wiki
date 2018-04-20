@@ -53,8 +53,8 @@ Indexing is perfromed by the `AWISC Server` calling a `REST service endpoint` on
 
  \# | Action              | Components Used
 ----|---------------------|----------------
--   | Automated indexing of the LDSH. | [AWISC Server](##AWISC-Server), [LDSH Server](##LDSH-Server), [Elasticsearch Engine](##Elasticsearch-Engine), [MySQL Database](##MySQL-Database)
--   | Manual indexing of the LDSH. | [AWISC UI](##AWISC-UI), [AWISC Server](##AWISC-Server), [LDSH Server](##LDSH-Server), [Elasticsearch Engine](##Elasticsearch-Engine), [MySQL Database](##MySQL-Database)
+.   | Automated indexing of the LDSH. | [AWISC Server](##AWISC-Server), [LDSH Server](##LDSH-Server), [Elasticsearch Engine](##Elasticsearch-Engine), [MySQL Database](##MySQL-Database)
+.   | Manual indexing of the LDSH. | [AWISC UI](##AWISC-UI), [AWISC Server](##AWISC-Server), [LDSH Server](##LDSH-Server), [Elasticsearch Engine](##Elasticsearch-Engine), [MySQL Database](##MySQL-Database)
 
 ## 4. Searching Using AWISC
 
