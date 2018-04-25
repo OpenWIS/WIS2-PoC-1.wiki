@@ -136,7 +136,14 @@ This section describes the technical characteristics of the software components 
 
 ## Operating System
 
-All `WIS2 PoC 1` applications were deployed on 64-bit `CentOS Linux release 7.4.1708 (Core)` operating systems.
+The operating system of the virtual machines that host the system components.
+
+ []() | []() | []() 
+------|------|------
+**Software** | <img src="img/icons/centos.png" height="40" /> | CentOS Linux release 7.4.1708, 64-bit
+**License** | | [Free software (GPL and other licenses)](https://www.gnu.org/licenses/gpl.html)
+**Download URL** | | [https://www.centos.org/download/](https://www.centos.org/download/)
+**Usage** | | `LDSH Gaul`, `LDSH Britannia`, `RDSH`, `AWISC`
 
 ## MySQL Database
 
