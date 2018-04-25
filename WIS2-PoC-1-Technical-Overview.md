@@ -204,7 +204,7 @@ Technology stack:
 &nbsp; | <img src="img/icons/javascript.png" height="40" /> | Javascript
 **Supported Browsers** | <img src="img/icons/firefox.jpeg" height="40" /> | [Firefox 54+](https://www.mozilla.org/en-US/firefox/)
 &nbsp; | <img src="img/icons/chrome.jpeg" height="40" /> | [Chrome 60+](https://www.google.com/chrome/), 
-&nbsp; | <img src="img/icons/ie.jpeg" height="40" /> | [Internet Explorer 10+]&nbsp; | <img src="img/icons/javascript.png" height="40" /> | (https://www.microsoft.com/en-us/download/internet-explorer.aspx)
+&nbsp; | <img src="img/icons/ie.jpeg" height="40" /> | [Internet Explorer 10+](https://www.microsoft.com/en-us/download/internet-explorer.aspx)
 &nbsp; | <img src="img/icons/edge.png" height="40" /> | [Edge 14+](https://www.microsoft.com/en-us/windows/microsoft-edge)
 **Security** | <img src="img/icons/jwt.png" height="40" /> | [JWT](https://jwt.io/)
 **Build Tool** | <img src="img/icons/maven.png" height="40" /> | [Apache Maven 3.5.0](https://maven.apache.org/)
@@ -229,7 +229,7 @@ Technology stack:
 &nbsp; | <img src="img/icons/javascript.png" height="40" /> | Javascript
 **Supported Browsers** | <img src="img/icons/firefox.jpeg" height="40" /> | [Firefox 54+](https://www.mozilla.org/en-US/firefox/)
 &nbsp; | <img src="img/icons/chrome.jpeg" height="40" /> | [Chrome 60+](https://www.google.com/chrome/), 
-&nbsp; | <img src="img/icons/ie.jpeg" height="40" /> | [Internet Explorer 10+]&nbsp; | <img src="img/icons/javascript.png" height="40" /> | (https://www.microsoft.com/en-us/download/internet-explorer.aspx)
+&nbsp; | <img src="img/icons/ie.jpeg" height="40" /> | [Internet Explorer 10+](https://www.microsoft.com/en-us/download/internet-explorer.aspx)
 &nbsp; | <img src="img/icons/edge.png" height="40" /> | [Edge 14+](https://www.microsoft.com/en-us/windows/microsoft-edge)
 **Security** | <img src="img/icons/jwt.png" height="40" /> | [JWT](https://jwt.io/)
 **Build Tool** | <img src="img/icons/maven.png" height="40" /> | [Apache Maven 3.5.0](https://maven.apache.org/)
@@ -254,7 +254,7 @@ Technology stack:
 &nbsp; | <img src="img/icons/javascript.png" height="40" /> | Javascript
 **Supported Browsers** | <img src="img/icons/firefox.jpeg" height="40" /> | [Firefox 54+](https://www.mozilla.org/en-US/firefox/)
 &nbsp; | <img src="img/icons/chrome.jpeg" height="40" /> | [Chrome 60+](https://www.google.com/chrome/), 
-&nbsp; | <img src="img/icons/ie.jpeg" height="40" /> | [Internet Explorer 10+]&nbsp; | <img src="img/icons/javascript.png" height="40" /> | (https://www.microsoft.com/en-us/download/internet-explorer.aspx)
+&nbsp; | <img src="img/icons/ie.jpeg" height="40" /> | [Internet Explorer 10+](https://www.microsoft.com/en-us/download/internet-explorer.aspx)
 &nbsp; | <img src="img/icons/edge.png" height="40" /> | [Edge 14+](https://www.microsoft.com/en-us/windows/microsoft-edge)
 **Security** | <img src="img/icons/jwt.png" height="40" /> | [JWT](https://jwt.io/)
 **Build Tool** | <img src="img/icons/maven.png" height="40" /> | [Apache Maven 3.5.0](https://maven.apache.org/)
